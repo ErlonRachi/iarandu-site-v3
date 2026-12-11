@@ -171,10 +171,15 @@ const pt = {
         role: "Coordenadora CGIR/SEDE · ANSN",
       },
       {
+        quote: "Time perfeito para encarar e vencer grandes desafios de IA.",
+        name: "Leonardo Nascimento",
+        role: "Executive Manager · RD Saúde",
+      },
+      {
         quote:
-          "Um entregável excelente que cumpre o escopo e abre caminhos. Essencial para o nosso plano de crescimento com dados e IA, alinhado com as expectativas dos nossos investidores.",
-        name: "Vasco Crivelli Visconti",
-        role: "Chiefs Group",
+          "Parceiros fundamentais para o desenvolvimento da plataforma de IA que acredito.",
+        name: "Naomi Garratt",
+        role: "Director of Technology · Throthline Co",
       },
     ],
   },
@@ -368,10 +373,15 @@ const en: Dict = {
         role: "Coordinator, CGIR/SEDE · ANSN",
       },
       {
+        quote: "The perfect team to take on and win big AI challenges.",
+        name: "Leonardo Nascimento",
+        role: "Executive Manager · RD Saúde",
+      },
+      {
         quote:
-          "An excellent deliverable that meets the scope and opens doors. Essential to our growth plan with data and AI, aligned with our investors' expectations.",
-        name: "Vasco Crivelli Visconti",
-        role: "Chiefs Group",
+          "Fundamental partners in developing the AI platform I believe in.",
+        name: "Naomi Garratt",
+        role: "Director of Technology · Throthline Co",
       },
     ],
   },
@@ -563,10 +573,15 @@ const it: Dict = {
         role: "Coordinatrice CGIR/SEDE · ANSN",
       },
       {
+        quote: "Il team perfetto per affrontare e vincere grandi sfide di IA.",
+        name: "Leonardo Nascimento",
+        role: "Executive Manager · RD Saúde",
+      },
+      {
         quote:
-          "Un deliverable eccellente che rispetta lo scope e apre strade. Essenziale per il nostro piano di crescita con dati e IA, in linea con le aspettative dei nostri investitori.",
-        name: "Vasco Crivelli Visconti",
-        role: "Chiefs Group",
+          "Partner fondamentali per lo sviluppo della piattaforma di IA in cui credo.",
+        name: "Naomi Garratt",
+        role: "Director of Technology · Throthline Co",
       },
     ],
   },

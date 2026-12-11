@@ -5,6 +5,10 @@
 import { useTranslations, toLang } from "../../i18n/ui";
 
 const t = useTranslations(toLang(Astro.currentLocale)).provas;
+// The featured card spans 2 of 3 columns, so the grid only fills flush when the
+// last card also spans 2 — needed whenever items % 3 === 1 (e.g. 4 testimonials).
+const n = t.items.length;
+const lastWide = n % 3 === 1 && n > 1;
 ---
 
 <section id="depoimentos" class="provas surface-soft sec-lg">
@@ -23,7 +27,12 @@ const t = useTranslations(toLang(Astro.currentLocale)).provas;
     <div class="provas-grid">
       {t.items.map((it, i) => (
         <figure
-          class:list={["card", "provas-card", { "provas-card-feat": i === 0 }, "reveal"]}
+          class:list={[
+            "card",
+            "provas-card",
+            { "provas-card-feat": i === 0, "provas-card-wide": lastWide && i === n - 1 },
+            "reveal",
+          ]}
           style={`transition-delay:${80 + i * 100}ms;`}
         >
           <span class="provas-quote" aria-hidden="true">&ldquo;</span>
@@ -52,7 +61,8 @@ const t = useTranslations(toLang(Astro.currentLocale)).provas;
   @media (min-width: 980px) {
     .provas-grid { grid-template-columns: repeat(3, 1fr); }
     /* featured card spans two columns for rhythm */
-    .provas-card-feat { grid-column: span 2; }
+    .provas-card-feat,
+    .provas-card-wide { grid-column: span 2; }
   }
 
   .provas-card {
